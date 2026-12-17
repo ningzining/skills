@@ -65,3 +65,4 @@ description: 用于开发、修改Go应用
 | `references/makefile.md` | Makefile 目标与写法 |
 | `references/error-handling.md` | 错误处理规范 |
 | `references/logger.md` | 日志处理规范 |
+|`references/middleware.md`| Gin 中间件规范 |
